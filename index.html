@@ -329,6 +329,7 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
 .tline .legend { position: absolute; right: 0; top: -14px; }
 .job .when .sym { color: var(--orange); margin-right: 8px; font-size: 1.1em; }
 
+
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; gap: 36px; margin-top: 40px; }
   .cgrid { grid-template-columns: 1fr; }
@@ -420,7 +421,7 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
       <div class="collab">
         <figure class="story">
           <span class="tape pink abs" style="--w:70px;--r:-5deg;left:50%;margin-left:-35px;top:-10px"></span>
-          <img src="collab/penguin-story.jpg" alt="My Instagram story about The Second Orbit by Shubhanshu Shukla, tagging Penguin India">
+          <img src="collab-penguin-story.jpg" alt="My Instagram story about The Second Orbit by Shubhanshu Shukla, tagging Penguin India">
         </figure>
         <div class="collab-body">
           <p><b>Collaboration with Penguin India.</b> Penguin India reached out to me about <i>The Second Orbit</i> by Shubhanshu Shukla and sent a review copy. I shared my review on my Instagram story.</p>
@@ -489,37 +490,37 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
 
 <script>
 /* ---------- EDIT THIS BLOCK ---------- */
-// For each Moshi Moshi reel: put the video file path in src (e.g. "reels/act-ii.mp4") or an Instagram link in link.
+// For each Moshi Moshi reel: put the video file path in src (e.g. "reels-act-ii.mp4") or an Instagram link in link.
 const REELS = [
-  { brand: "Aryan Milestones", c1: "#FF8A3D", c2: "#3A1250", src: "reels/aryan-milestones.mp4", image: "reels/aryan-milestones.jpg", link: "" },
-  { brand: "Aquarium Paradise", c1: "#6C5CFF", c2: "#1D0F6B", src: "reels/aquarium-paradise.mp4", image: "reels/aquarium-paradise.jpg", link: "" },
-  { brand: "Act II", c1: "#FF8A3D", c2: "#6A1B3A", src: "reels/act-ii-1.mp4", image: "reels/act-ii-1.jpg", link: "" },
-  { brand: "RISM", c1: "#FF6FC0", c2: "#3A1250", src: "reels/rism.mp4", image: "reels/rism.jpg", link: "" },
-  { brand: "Haldiram's", c1: "#E9B3C1", c2: "#7B2A52", src: "reels/haldirams.mp4", image: "reels/haldirams.jpg", link: "" },
-  { brand: "Act II", c1: "#FF8A3D", c2: "#6A1B3A", src: "reels/act-ii-2.mp4", image: "reels/act-ii-2.jpg", link: "" },
-  { brand: "Iconica", c1: "#6C5CFF", c2: "#1D0F6B", src: "reels/iconica.mp4", image: "reels/iconica.jpg", link: "" },
-  { brand: "Gluzo", c1: "#FF6FC0", c2: "#3A1250", src: "reels/gluzo.mp4", image: "reels/gluzo.jpg", link: "" },
-  { brand: "Fun World", c1: "#E9B3C1", c2: "#7B2A52", src: "reels/fun-world-2.mp4", image: "reels/fun-world-2.jpg", link: "" }
+  { brand: "Aryan Milestones", c1: "#FF8A3D", c2: "#3A1250", src: "reels-aryan-milestones.mp4", image: "reels-aryan-milestones.jpg", link: "" },
+  { brand: "Aquarium Paradise", c1: "#6C5CFF", c2: "#1D0F6B", src: "reels-aquarium-paradise.mp4", image: "reels-aquarium-paradise.jpg", link: "" },
+  { brand: "Act II", c1: "#FF8A3D", c2: "#6A1B3A", src: "reels-act-ii-1.mp4", image: "reels-act-ii-1.jpg", link: "" },
+  { brand: "RISM", c1: "#FF6FC0", c2: "#3A1250", src: "reels-rism.mp4", image: "reels-rism.jpg", link: "" },
+  { brand: "Haldiram's", c1: "#E9B3C1", c2: "#7B2A52", src: "reels-haldirams.mp4", image: "reels-haldirams.jpg", link: "" },
+  { brand: "Act II", c1: "#FF8A3D", c2: "#6A1B3A", src: "reels-act-ii-2.mp4", image: "reels-act-ii-2.jpg", link: "" },
+  { brand: "Iconica", c1: "#6C5CFF", c2: "#1D0F6B", src: "reels-iconica.mp4", image: "reels-iconica.jpg", link: "" },
+  { brand: "Gluzo", c1: "#FF6FC0", c2: "#3A1250", src: "reels-gluzo.mp4", image: "reels-gluzo.jpg", link: "" },
+  { brand: "Fun World", c1: "#E9B3C1", c2: "#7B2A52", src: "reels-fun-world-2.mp4", image: "reels-fun-world-2.jpg", link: "" }
 ];
 
 // Intro video (16:9 landscape). Put the file path in src, e.g. "intro.mp4", and an optional poster image in poster.
-const INTRO = { src: "", poster: "", link: "" };
+const INTRO = { src: "", poster: "", link: "", youtube: "MClsAujQPK8" };
 
 // Personal brand cards. For each one add src (a video file) and/or image (a photo or cover), and optionally link (Instagram).
 const POSTS = [
-  { kind: "Reel", title: "National level hackathon", big: "161K+", unit: "views", lines: [], c1: "#FF8A3D", c2: "#6A1B3A", src: "reels/hackathon.mp4", image: "reels/hackathon.jpg", link: "" },
-  { kind: "Reel", title: "Study & productivity tips", big: "2.1M+", unit: "views", lines: [], c1: "#E9B3C1", c2: "#7B2A52", src: "reels/study-tips.mp4", image: "reels/study-tips.jpg", link: "" },
-  { kind: "Reel", title: "Workshop promotion", big: "276K+", unit: "views", lines: [], c1: "#6C5CFF", c2: "#1D0F6B", src: "reels/workshop.mp4", image: "reels/workshop.jpg", link: "" },
-  { kind: "Reel", title: "Citizen science communication", big: "470K+", unit: "views", lines: [], c1: "#FF7A1A", c2: "#5A1E3F", src: "reels/citizen-science.mp4", image: "reels/citizen-science.jpg", link: "" }
+  { kind: "Reel", title: "National level hackathon", big: "161K+", unit: "views", lines: [], c1: "#FF8A3D", c2: "#6A1B3A", src: "reels-hackathon.mp4", image: "reels-hackathon.jpg", link: "" },
+  { kind: "Reel", title: "Study & productivity tips", big: "2.1M+", unit: "views", lines: [], c1: "#E9B3C1", c2: "#7B2A52", src: "reels-study-tips.mp4", image: "reels-study-tips.jpg", link: "" },
+  { kind: "Reel", title: "Workshop promotion", big: "276K+", unit: "views", lines: [], c1: "#6C5CFF", c2: "#1D0F6B", src: "reels-workshop.mp4", image: "reels-workshop.jpg", link: "" },
+  { kind: "Reel", title: "Citizen science communication", big: "470K+", unit: "views", lines: [], c1: "#FF7A1A", c2: "#5A1E3F", src: "reels-citizen-science.mp4", image: "reels-citizen-science.jpg", link: "" }
 ];
 
 const DESIGNS = [
   // Entries with a link open that Instagram post when clicked.
-  { title: "Physics Playlists List", org: "@yuvistudies", kind: "Carousel", src: "designs/physics-playlists.jpg", link: "https://www.instagram.com/p/Ddq3PojGmtz/", c1: "#6C5CFF", c2: "#2A15B5" },
-  { title: "Student Meetup #283", org: "Sundarbans House", kind: "Poster", src: "designs/student-meetup.jpg", c1: "#D8B88A", c2: "#6A3A2A" },
-  { title: "Black Hole Simulation", org: "YPAE Club", kind: "Poster", src: "designs/blackhole-workshop.jpg", c1: "#1A1A2E", c2: "#05050A" },
-  { title: "Group Head Recruitment", org: "Sundarbans House", kind: "Recruitment", src: "designs/hobby-heads.jpg", c1: "#2A15B5", c2: "#0B0A3A" },
-  { title: "Book Recs for Space Nerds", org: "@yuvistudies", kind: "Carousel", src: "designs/book-recs.jpg", c1: "#6C5CFF", c2: "#3A1250" }
+  { title: "Physics Playlists List", org: "@yuvistudies", kind: "Carousel", src: "designs-physics-playlists.jpg", link: "https://www.instagram.com/p/Ddq3PojGmtz/", c1: "#6C5CFF", c2: "#2A15B5" },
+  { title: "Student Meetup #283", org: "Sundarbans House", kind: "Poster", src: "designs-student-meetup.jpg", c1: "#D8B88A", c2: "#6A3A2A" },
+  { title: "Black Hole Simulation", org: "YPAE Club", kind: "Poster", src: "designs-blackhole-workshop.jpg", c1: "#1A1A2E", c2: "#05050A" },
+  { title: "Group Head Recruitment", org: "Sundarbans House", kind: "Recruitment", src: "designs-hobby-heads.jpg", c1: "#2A15B5", c2: "#0B0A3A" },
+  { title: "Book Recs for Space Nerds", org: "@yuvistudies", kind: "Carousel", src: "designs-book-recs.jpg", c1: "#6C5CFF", c2: "#3A1250" }
 ];
 
 const JOBS = [
@@ -799,6 +800,10 @@ bindReels($("reelGrid"), REELS);
 /* hero card: intro video (16:9) */
 (function () {
   const box = $("feature");
+  if (INTRO.youtube) {
+    box.innerHTML = `<iframe src="https://www.youtube.com/embed/${INTRO.youtube}?rel=0" title="Intro video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2"></iframe>`;
+    return;
+  }
   if (INTRO.src) {
     box.innerHTML = `<video src="${esc(INTRO.src)}" controls playsinline preload="metadata"${INTRO.poster ? ` poster="${esc(INTRO.poster)}"` : ""}></video>`;
     return;
