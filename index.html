@@ -317,6 +317,14 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
 .cdot.big { width: 22px; height: 22px; margin: -11px 0 0 -11px; }
 .cdot.neg { width: 34px; height: 34px; margin: -17px 0 0 -17px; background: #fff; border-color: transparent; box-shadow: none; mix-blend-mode: difference; }
 .doodle { display: block; opacity: 0.42; }
+.shots { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 34px 30px; align-items: center; }
+.shot { position: relative; margin: 0; background: var(--cream); padding: 10px; border-radius: 22px; box-shadow: 0 14px 24px rgba(0, 0, 0, 0.45); transition: transform 0.25s; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.shot.s1 { transform: rotate(-0.9deg); }
+.shot.s2 { transform: rotate(1.1deg); }
+.shot.s3 { grid-column: 1 / -1; transform: rotate(-0.5deg); }
+.shot:hover { transform: rotate(0deg) translateY(-3px); }
+@media (max-width: 760px) { .shots { grid-template-columns: minmax(0, 1fr); } .shot.s3 { grid-column: auto; } }
 
 /* experience timeline */
 .tline { position: relative; height: 84px; margin: -8px 0 26px; }
@@ -362,7 +370,7 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
 <header class="nav">
   <div class="nav-in">
     <nav class="links" aria-label="Sections">
-      <a href="#own">Personal brand</a><a href="#reels">Agency work</a><a href="#design">Graphic design</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#statistics">Statistics</a><a href="#own">Personal brand</a><a href="#reels">Agency work</a><a href="#design">Graphic design</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -382,8 +390,8 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
     <div class="hero-grid">
       <div class="hero-l">
         <h2 class="about-h">About me</h2>
-        <p class="about-p">Helloo, I'm a data-driven and highly creative social media marketer with a track record of scaling digital communities and driving e-commerce growth. I've scaled a managed platform to 50K+ followers and my own STEM content page to 34K+ followers, and I've worked with paid ads (Meta and Google), influencer marketing and brand partnerships.</p>
-        <p class="about-p">Right now I'm a Content Creator Intern at Moshi Moshi, making reels for brands like Act II, Haldiram's, Sunday Reserve and RISM. I'm looking for a role in content creation, content strategy or social media, where I can use execution and analytics to build brand awareness and conversion.</p>
+        <p class="about-p">Helloo, I'm a data-driven and highly creative social media marketer with a track record of scaling digital communities and driving e-commerce growth. I've scaled a managed platform to 50K+ followers and my own STEM content page to 35K+ followers, and I've worked with paid ads (Meta and Google), influencer marketing and brand partnerships.</p>
+        <p class="about-p">I recently interned as a Content Creator at Moshi Moshi, where I made reels for brands like Act II, Haldiram's, Sunday Reserve and RISM. I'm looking for a role in content creation, content strategy or social media, where I can use execution and analytics to build brand awareness and conversion.</p>
         <div class="cta">
           <a class="btn solid" href="#reels">Watch the reels</a>
           <a class="btn" href="#contact">Get in touch</a>
@@ -410,12 +418,30 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
     </div>
   </div>
 
+  <section id="statistics">
+    <div class="head"><h2>Statis<em>tics</em></h2><span class="label">Instagram account insights</span></div>
+    <div class="shots">
+      <figure class="shot s1">
+        <span class="tape pink abs" style="--w:96px;--r:-6deg;top:-13px;left:12%"></span>
+        <img src="stats/account-insights.png" alt="Instagram account insights: 2,708,191 views, 1,172,941 viewers, 83.3% of views from non-followers; reels 44.6%, posts 41.1%, stories 14.4%">
+      </figure>
+      <figure class="shot s2">
+        <span class="tape orange abs" style="--w:84px;--r:5deg;top:-12px;right:14%"></span>
+        <img src="stats/profile-activity.png" alt="Instagram profile activity: 30,183 total, 24,948 profile visits, 5,235 external link taps">
+      </figure>
+      <figure class="shot s3">
+        <span class="tape blue abs" style="--w:96px;--r:-4deg;top:-13px;left:50%;margin-left:-48px"></span>
+        <img src="stats/top-posts.png" alt="Top five posts by views: 1.3M, 229K, 172K, 156K and 143K">
+      </figure>
+    </div>
+  </section>
+
   <section id="own">
     <div class="studies">
       <span class="tape orange abs" style="--w:112px;--r:-5deg;top:-12px;left:8%"></span>
-      <div class="sticker abs" style="--sz:92px;--bg-s:var(--hotpink);right:3%;top:-46px">34K+<small>followers</small></div>
-      <div class="head"><h2>Personal <em>Brand</em></h2><span class="label">STEM content creator · Jan 2026 to now</span></div>
-      <div class="bio"><b>34K+</b><span>followers on @yuvistudies, a STEM study page I started to share resources and motivation with students.</span></div>
+      <div class="sticker abs" style="--sz:92px;--bg-s:var(--hotpink);right:3%;top:-46px">35K+<small>followers</small></div>
+      <div class="head"><h2>Personal <em>Brand</em></h2><span class="label">Content creator · Jan 2026 to now</span></div>
+      <div class="bio"><b>35K+</b><span>followers on @yuvistudies, a STEM study page I started to share resources and motivation with students.</span></div>
       <div class="posts" id="posts" tabindex="0" aria-label="Personal brand reels, scroll sideways"></div>
       <p class="hint">Scroll sideways to see more.</p>
       <div class="collab">
@@ -460,7 +486,7 @@ footer { margin-top: 28px; display: flex; justify-content: space-between; gap: 1
     <div class="head"><h2>Why work <em class="und">with me<svg class="draw" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="300" d="M3 8C30 2 50 13 80 7S130 2 160 8S190 6 197 5"/></svg></em></h2></div>
     <ul class="why">
       <li>Proven success organically building and engaging large STEM student communities.</li>
-      <li>Data-driven content strategist who scaled an educational, niche account to 34K+ followers.</li>
+      <li>Data-driven content strategist who scaled an educational, niche account to 35K+ followers.</li>
       <li>End-to-end execution across algorithm-optimized video editing, graphic design and analytics.</li>
       <li>Deep understanding of new age digital culture, applied to academic and tech-focused branding.</li>
       <li>Hands-on with paid ads, influencer marketing and brand partnerships, from Meta and Google campaigns to a book review collaboration with Penguin India.</li>
@@ -524,9 +550,9 @@ const DESIGNS = [
 ];
 
 const JOBS = [
-  { role: "Content Creator Intern", org: "Moshi Moshi", when: "August 2026 to present", text: "Creating short-form reels for brands including Act II, Haldiram's, RISM, Iconica, Gluzo, Fun World and Aquarium Paradise, handling hooks, on-screen text and editing so each reel fits the brand's voice and audience, with a focus on awareness and engagement." },
-  { role: "STEM Content Creator", org: "@yuvistudies", when: "Jan 2026 to present", text: "Run a STEM study page that has grown to 34K+ followers, sharing study resources, physics and astrophysics explainers and motivation with students. Reels on the page have reached up to 2.1M+ views, and the page has led to collaborations such as a book review with Penguin India." },
-  { role: "Founder", org: "YPAE Club", when: "Jan 2026 to present", text: "Run all digital marketing, social promotion and operations for the Young Physics & Astrophysics Enthusiasts Club. Launched two online workshops, from promo content to registration. Workshop 2 drew participants from India, Canada, the UK, the USA, Singapore, Brazil and more." },
+  { role: "Content Creator", org: "@yuvistudies", when: "Jan 2026 to present", text: "Run a STEM study page that has grown to 35K+ followers, sharing study resources, physics and astrophysics explainers and motivation with students. Reels on the page have reached up to 2.1M+ views, and the page has led to collaborations such as a book review with Penguin India." },
+  { role: "Co-founder & Head of Marketing", org: "YPAE Club", when: "Jan 2026 to present", text: "Run all digital marketing, social promotion and operations for the Young Physics & Astrophysics Enthusiasts Club. Launched two online workshops, from promo content to registration. Workshop 2 drew participants from India, Canada, the UK, the USA, Singapore, Brazil and more." },
+  { role: "Content Creator Intern", org: "Moshi Moshi", when: "August 2026 to November 2026", text: "Created short-form reels for brands including Act II, Haldiram's, RISM, Iconica, Gluzo, Fun World and Aquarium Paradise, handling hooks, on-screen text and editing so each reel fit the brand's voice and audience, with a focus on awareness and engagement." },
   { role: "Graphic Designer", org: "Sundarbans House", when: "May to Sept 2025", text: "Core member of the design team, making festival posts, recruitment graphics and event layouts." },
   { role: "Social Media Manager", org: "Kovai Kathaigal", when: "Apr 2024 to Dec 2025", text: "Led editing and content strategy for a niche local history creator. Scaled the account to 50K+ followers on Instagram through storytelling and algorithm-optimized editing." },
   { role: "Founder", org: "Gen-Z Glitz", when: "Jan 2024 to Apr 2025", text: "Built and scaled an e-commerce business with Instagram as the main funnel. Used Meta Ads, Google Ads and influencer marketing, with a focus on ROAS and sales volume." }
@@ -615,7 +641,7 @@ function addDoodles(id, n) {
     SCRAPS[id].push(item(svg, { pos: `left:${(1 + Math.random() * 92).toFixed(1)}%;top:${(3 + Math.random() * 88).toFixed(1)}%`, r: Math.round(-30 + Math.random() * 60), sp: (0.02 + Math.random() * 0.06).toFixed(3), hm: k % 2 === 1 }));
   }
 }
-addDoodles("hero", 8); addDoodles("own", 5); addDoodles("reels", 7); addDoodles("design", 7); addDoodles("experience", 8); addDoodles("why", 6);
+addDoodles("hero", 8); addDoodles("statistics", 4); addDoodles("own", 5); addDoodles("reels", 7); addDoodles("design", 7); addDoodles("experience", 8); addDoodles("why", 6);
 
 Object.keys(SCRAPS).forEach((id) => {
   const host = $(id);
@@ -661,7 +687,7 @@ if (!reduceMotion && movers.length) {
 
 /* page-flip reveal as each section scrolls into view */
 (function () {
-  const secs = [...document.querySelectorAll("#own, #reels, #design, #experience, #why, #contact")];
+  const secs = [...document.querySelectorAll("#statistics, #own, #reels, #design, #experience, #why, #contact")];
   if (reduceMotion || !("IntersectionObserver" in window)) return;
   const io = new IntersectionObserver((es) => {
     es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
